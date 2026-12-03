@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ПАРА — взуття сток і секонд</title>
+<meta name="description" content="Взуття сток і секонд з доставкою по Україні. Нові пари з розпродажів і відібране вживане з чесною оцінкою стану.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<div class="progress" id="progress"></div>
+<div id="chrome-top"></div>
+<main>
+<section class="hero">
+  <div class="hero__tag" data-reveal>Взуття · сток і секонд · Україна</div>
+  <h1 class="disp" data-split>Взуття з характером</h1>
+  <div class="hero__shoe" data-speed="0.12"><div class="float">
+    <svg viewBox="0 0 400 220" role="img" aria-label="Кросівок">
+      <path d="M18 160 H382 Q392 160 390 174 Q386 192 366 192 H40 Q18 192 18 172 Z" fill="#FFFFFF"/>
+      <path d="M28 160 C26 120 36 84 66 74 L118 66 C140 84 168 100 204 104 C246 108 296 116 338 134 C368 146 384 150 384 160 Z" fill="#CFFF2E"/>
+      <path d="M60 132 C140 142 230 132 300 142" stroke="#0B0B0B" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M150 86 l22 -14 M170 96 l22 -14 M192 104 l20 -12" stroke="#0B0B0B" stroke-width="5" stroke-linecap="round"/>
+    </svg></div></div>
+  <div class="sticker" data-reveal="scale" style="--d:.6s"><span data-spin="0.12" data-rot="12" data-speed="0.05" style="display:block">Нові<br>надходження</span></div>
+  <p class="hero__lead" data-reveal style="--d:.5s">Сток і секонд: нове з розпродажів та перевірене вживане. Кожна пара з чесним описом.</p>
+  <div class="hero__cta" data-reveal style="--d:.7s">
+    <a class="btn" href="catalog.html?type=stock">Дивитись сток →</a>
+    <a class="btn btn--ghost" href="catalog.html?type=second">Дивитись секонд →</a>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec__head"><h2 class="disp" data-split>Свіжі пари</h2><a class="more" href="catalog.html" data-reveal>Весь каталог →</a></div>
+  <div class="grid" id="new-grid"></div>
+</section>
+
+<section class="split">
+  <a class="split__a" href="catalog.html?type=stock" data-reveal="left">
+    <span class="disp big">Сток</span>
+    <p>Нові пари з оригінальними коробками. Залишки колекцій і рідкісні розміри.</p>
+    <span class="go">Весь сток →</span>
+  </a>
+  <a class="split__b" href="catalog.html?type=second" data-reveal="right">
+    <span class="disp big">Секонд</span>
+    <p>Відібране вручну. Кожна пара з оцінкою стану й фото підошви.</p>
+    <span class="go">Весь секонд →</span>
+  </a>
+</section>
+
+<div class="band" aria-hidden="true"><span class="band__txt" data-xspeed="-0.35">Сток ✦ Секонд ✦ Сток ✦ Секонд ✦ Сток ✦ Секонд ✦ Сток ✦ Секонд</span></div>
+
+<section class="sec">
+  <div class="marks" data-stagger>
+    <div class="mark" style="background:#fff" data-reveal><b>01</b><h3>Огляд перед оплатою</h3><p>Забираєте посилку на пошті, оглядаєте, і тільки тоді платите.</p></div>
+    <div class="mark" style="background:var(--pink)" data-reveal><b>02</b><h3>Чесний опис стану</h3><p>Для секонду: оцінка, фото підошви, устілки й слідів носіння.</p></div>
+    <div class="mark" style="background:var(--lime)" data-reveal><b>03</b><h3>Відправка по Україні</h3><p>Нова пошта у ваше відділення або поштомат.</p></div>
+  </div>
+</section>
+</main>
+<div id="chrome-bottom"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

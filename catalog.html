@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Каталог — ПАРА</title>
+<meta name="description" content="Каталог взуття: сток і секонд. Фільтри за розміром, категорією та ціною.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalog">
+<div class="progress" id="progress"></div>
+<div id="chrome-top"></div>
+<main>
+<section class="page-head"><h1 class="disp" data-split>Каталог</h1></section>
+<div class="filters" role="search">
+  <input id="f-q" type="search" placeholder="Пошук за назвою чи брендом" aria-label="Пошук">
+  <select id="f-type" aria-label="Тип"><option value="">Сток і секонд</option><option value="stock">Сток</option><option value="second">Секонд</option></select>
+  <select id="f-gender" aria-label="Для кого"><option value="">Для всіх</option><option value="women">Жіноче</option><option value="men">Чоловіче</option></select>
+  <select id="f-cat" aria-label="Категорія"><option value="">Усі категорії</option></select>
+  <select id="f-size" aria-label="Розмір"><option value="">Будь-який розмір</option></select>
+  <select id="f-sort" aria-label="Сортування"><option value="new">Спочатку нові</option><option value="cheap">Спочатку дешевші</option><option value="exp">Спочатку дорожчі</option></select>
+</div>
+<div class="count" id="count" aria-live="polite"></div>
+<section class="sec" style="padding-top:32px"><div class="grid" id="grid"></div></section>
+</main>
+<div id="chrome-bottom"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
